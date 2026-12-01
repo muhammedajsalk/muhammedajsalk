@@ -104,18 +104,13 @@ I handle AWS deployments, payment integrations and production support, and I enj
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammedajsalk&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" height="180" alt="All-time GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=muhammedajsalk&theme=react&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" height="180" alt="GitHub streak and total contributions" />
+  <img src="https://streak-stats.demolab.com/?user=muhammedajsalk&theme=react&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" alt="GitHub streak and total contributions" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammedajsalk&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=36BCF7" alt="Top languages" />
-</p>
-
-**Recent activity (last 31 days)**
+**Contribution calendar (last 12 months)**
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammedajsalk&theme=react-dark&hide_border=true&bg_color=0D1117&line=36BCF7&point=2C3E50&area=true" width="95%" alt="Muhammed Ajsal's GitHub contribution activity" />
+  <img src="https://ghchart.rshah.org/36BCF7/muhammedajsalk" width="95%" alt="Muhammed Ajsal's GitHub contribution calendar" />
 </p>
 
 ---
